@@ -37,7 +37,7 @@ Every app below links to its page on Appdonia, with screenshots, what gets insta
 
 </div>
 
-> Every app on this list is free and open source, but running one yourself still means Docker, a database, a domain, SSL, backups and updates. [Appdonia](https://appdonia.com/alternatives-to/airtable), built by [Mobidonia](https://mobidonia.com), does that part for you:
+> Every app on this list is free to self-host, but running one yourself still means Docker, a database, a domain, SSL, backups and updates. [Appdonia](https://appdonia.com/alternatives-to/airtable), built by [Mobidonia](https://mobidonia.com), does that part for you:
 >
 > 1. **Connect a server you own.** Any VPS works.
 > 2. **Pick an app.** Every app below has its own page with an install button.
@@ -154,7 +154,7 @@ No. Airtable is cloud-only. The apps on this list can all run on your own server
 
 ### Is there a free Airtable alternative with no record limits?
 
-Every app on this list is free and open source. Self-hosted, the only limit on records is the size of your server.
+Every app on this list is free to self-host. The only limit on records is the size of your server.
 
 ### Can I put an Airtable-like interface on my existing database?
 
@@ -166,6 +166,16 @@ Yes. [nocodb/nocodb](https://appdonia.com/self-host/nocodb) can connect to an ex
 
 - [Best Notion Alternatives](https://github.com/mobidonia/best-notion-alternatives): open-source, self-hosted Notion alternatives.
 - [Best Evernote Alternatives](https://github.com/mobidonia/best-evernote-alternatives): open-source, self-hosted Evernote alternatives.
+- [Best Firebase Alternatives](https://github.com/mobidonia/best-firebase-alternatives): open-source, self-hosted Firebase alternatives.
+- [Best Elasticsearch Alternatives](https://github.com/mobidonia/best-elasticsearch-alternatives): open-source, self-hosted Elasticsearch alternatives.
+- [Best Tableau Alternatives](https://github.com/mobidonia/best-tableau-alternatives): open-source, self-hosted Tableau alternatives.
+- [Best Datadog Alternatives](https://github.com/mobidonia/best-datadog-alternatives): open-source, self-hosted Datadog alternatives.
+- [Best Dropbox Alternatives](https://github.com/mobidonia/best-dropbox-alternatives): open-source, self-hosted Dropbox alternatives.
+- [Best Zapier Alternatives](https://github.com/mobidonia/best-zapier-alternatives): open-source, self-hosted Zapier alternatives.
+- [Best ChatGPT Alternatives](https://github.com/mobidonia/best-chatgpt-alternatives): open-source, self-hosted ChatGPT alternatives.
+- [Best Slack Alternatives](https://github.com/mobidonia/best-slack-alternatives): open-source, self-hosted Slack alternatives.
+- [Best Trello Alternatives](https://github.com/mobidonia/best-trello-alternatives): open-source, self-hosted Trello alternatives.
+- [Best 1Password Alternatives](https://github.com/mobidonia/best-1password-alternatives): open-source, self-hosted 1Password alternatives.
 - [All Airtable alternatives on Appdonia](https://appdonia.com/alternatives-to/airtable)
 - [Every product you can replace with a self-hosted app](https://appdonia.com/alternatives)
 
